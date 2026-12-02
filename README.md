@@ -20,7 +20,7 @@ Antes de ejecutar el proyecto, asegúrate de contar con lo siguiente:
 ##  Instrucciones para ejecutar el proyecto
 
 ### 1. Clonar el repositorio
- *Abre el IDE de Android Studio
- *En la barra superior selecciona File > New > Proyect From Version Control
- *En URL pega el siguiente enlace: https://github.com/EsmeraldaRangel/appRickyMorty.git
- *Selecciona 'clone' y ya que se haya sincronizado el Gradel, presionas 'Run'.
+ * **Abre el IDE de Android Studio
+ * **En la barra superior selecciona File > New > Proyect From Version Control
+ * **En URL pega el siguiente enlace: https://github.com/EsmeraldaRangel/appRickyMorty.git
+ * **Selecciona 'clone' y ya que se haya sincronizado el Gradel, presionas 'Run'.
