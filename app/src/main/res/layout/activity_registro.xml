@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo"
+    android:gravity="center"
+    android:padding="16dp"
+    tools:context=".RegistroActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:text="Crear cuenta"
+            android:textSize="45sp"
+            android:textStyle="bold"
+            android:textColor="@color/titulos"
+            android:id="@+id/crearcuenta"
+            />
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre: "
+            android:textColorHint="@color/color2"
+            android:backgroundTint="@color/color1"
+            android:textColor="@color/white"
+            android:inputType="textPersonName"
+            android:id="@+id/nombre"/>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:hint="Correo: "
+            android:textColor="@color/white"
+            android:textColorHint="@color/color2"
+            android:backgroundTint="@color/color1"
+            android:inputType="textEmailAddress"
+            android:id="@+id/correo"/>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:hint="Contraseña: "
+            android:textColorHint="@color/color2"
+            android:backgroundTint="@color/color1"
+            android:textColor="@color/white"
+            android:inputType="textPassword"
+            android:id="@+id/contraseña"/>
+
+        <Button
+            android:layout_width="459dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp"
+            android:text="Registrarse"
+            android:textSize="20dp"
+            android:id="@+id/registrar"/>
+
+
+
+
+    </LinearLayout>
+
+</RelativeLayout>
